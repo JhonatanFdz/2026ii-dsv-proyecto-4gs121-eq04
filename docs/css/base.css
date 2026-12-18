@@ -1,4 +1,13 @@
-/* @font-face { */
+/* Fuente desactivada temporalmente:
+   @font-face {
+     font-family: "FuenteProyecto";
+     src: url("../assets/fonts/fuente-proyecto.woff2") format("woff2");
+     font-weight: 400 700;
+     font-style: normal;
+     font-display: swap;
+   }
+*/
+
 /*   font-family: "FuenteProyecto";
 /*   src: url("../assets/fonts/fuente-proyecto.woff2") format("woff2");
 /*   font-weight: 400 700;
