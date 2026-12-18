@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo de la Colección General y consulta de préstamos activos con renovación.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>Catálogo y préstamos — Biblioteca Universitaria</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/tablas.css">
+  <script src="js/menu.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/prestamos.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="site-brand">
+      <img src="assets/img/logo-biblioteca.svg" alt="Logo Biblioteca Universitaria" width="40" height="40">
+      <div>
+        <strong>Biblioteca Universitaria</strong>
+        <p>Equipo 04 — Grupo 4GS121</p>
+      </div>
+    </div>
+    <div data-menu-contenedor>
+      <nav aria-label="Navegación de respaldo">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html" aria-current="page">Catálogo y préstamos</a></li>
+          <li><a href="prestamo.html">Solicitar préstamo</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    <h1>Catálogo y préstamos</h1>
+
+    <section aria-labelledby="titulo-catalogo">
+      <h2 id="titulo-catalogo">Colección General</h2>
+      <p data-catalogo-actualizado>Catálogo actualizado al <time datetime="2026-12-06">6 dic 2026</time></p>
+      <div data-catalogo-estado></div>
+
+      <div class="tabla-contenedor" tabindex="0" role="region" aria-labelledby="titulo-catalogo">
+        <table>
+          <caption>Disponibilidad por título y modalidad</caption>
+          <colgroup>
+            <col>
+            <col span="2">
+            <col span="3">
+          </colgroup>
+          <thead>
+            <tr>
+              <th id="col-titulo" rowspan="2" scope="col">Título</th>
+              <th id="col-autor" rowspan="2" scope="col">Autor</th>
+              <th id="col-anio" rowspan="2" scope="col">Año</th>
+              <th id="grp-sala" colspan="1" scope="colgroup">En sala</th>
+              <th id="grp-domicilio" colspan="2" scope="colgroup">A domicilio</th>
+            </tr>
+            <tr>
+              <th id="col-sala" scope="col" headers="grp-sala">Sala (e.1)</th>
+              <th id="col-total" scope="col" headers="grp-domicilio">Ejemplares</th>
+              <th id="col-disp" scope="col" headers="grp-domicilio">Disponibles</th>
+            </tr>
+          </thead>
+          <tbody data-catalogo-tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-prestamos">
+      <h2 id="titulo-prestamos">Mis préstamos</h2>
+      <div data-prestamos-estado></div>
+      <div data-prestamos-aviso></div>
+
+      <div class="tabla-contenedor" tabindex="0" role="region" aria-labelledby="titulo-prestamos">
+        <table>
+          <caption>Préstamos activos de la cuenta</caption>
+          <thead>
+            <tr>
+              <th id="p-col-0" scope="col">Título</th>
+              <th id="p-col-1" scope="col">Ejemplar</th>
+              <th id="p-col-2" scope="col">Prestado</th>
+              <th id="p-col-3" scope="col">Devolver</th>
+              <th id="p-col-4" scope="col">Renovaciones</th>
+              <th id="p-col-5" scope="col">Acción</th>
+            </tr>
+          </thead>
+          <tbody data-prestamos-tbody></tbody>
+          <tfoot data-prestamos-tfoot></tfoot>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <address>Universidad Tecnológica de Panamá — Centro Regional de Veraguas</address>
+    <time datetime="2026-12-18">18 dic 2026</time>
+  </footer>
+</body>
+</html>
