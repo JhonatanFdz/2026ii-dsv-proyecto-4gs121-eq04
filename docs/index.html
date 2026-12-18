@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Servicio de préstamo a domicilio de la Biblioteca Universitaria: reglas, ejemplares y renovaciones.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>Biblioteca Universitaria — Préstamo a Domicilio</title>
+  <link rel="stylesheet" href="css/base.css">
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
+  <header class="site-header">
+    <div class="site-brand">
+      <img src="assets/img/logo-biblioteca.svg" alt="Logo Biblioteca Universitaria" width="40" height="40">
+      <div>
+        <strong>Biblioteca Universitaria</strong>
+        <p>Equipo 04 — Grupo 4GS121</p>
+      </div>
+    </div>
+    <div data-menu-contenedor>
+      <nav aria-label="Navegación de respaldo">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo y préstamos</a></li>
+          <li><a href="prestamo.html">Solicitar préstamo</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    <h1>Préstamo a Domicilio — Biblioteca Universitaria</h1>
+
+    <section aria-labelledby="sec-servicio">
+      <h2 id="sec-servicio">El servicio</h2>
+      <p>Permite llevar a casa libros de la <dfn>Colección General</dfn> para estudio o investigación fuera de sala.</p>
+    </section>
+
+    <section aria-labelledby="sec-ejemplares">
+      <h2 id="sec-ejemplares">Qué ejemplares se prestan</h2>
+      <p>Cada título cuenta con varios ejemplares; el <abbr title="ejemplar 1">e.1</abbr> se reserva para consulta en sala y del e.2 en adelante se usan para préstamo a domicilio.</p>
+    </section>
+
+    <section aria-labelledby="sec-renovacion">
+      <h2 id="sec-renovacion">Cómo se renueva</h2>
+      <p>Cada préstamo admite hasta 3 renovaciones de 7 días cada una, siempre que no existan adeudos ni multas.</p>
+    </section>
+
+    <section aria-labelledby="sec-reglas">
+      <h2 id="sec-reglas">Origen de las reglas</h2>
+      <blockquote cite="https://utp.ac.pa">
+        <p>Las condiciones de consulta y préstamo siguen el <cite>Reglamento de Servicios Bibliotecarios del Sistema de Bibliotecas de la UTP</cite>.</p>
+      </blockquote>
+      <p>Fuente: <a href="https://utp.ac.pa" rel="noopener noreferrer" target="_blank">Sistema de Bibliotecas UTP</a>.</p>
+    </section>
+
+    <aside aria-label="Recomendación">
+      <h2>Recomendación</h2>
+      <p>Consulta la disponibilidad en el catálogo antes de solicitar tu retiro y verifica el límite de renovaciones de tu cuenta.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <address>Universidad Tecnológica de Panamá — Centro Regional de Veraguas</address>
+    <time datetime="2026-12-18">18 dic 2026</time>
+  </footer>
+</body>
+</html>

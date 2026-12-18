@@ -1,0 +1,53 @@
+.form-prestamo {
+  display: grid;
+  gap: var(--space-4);
+}
+
+fieldset {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  background: var(--surface);
+}
+
+.campo {
+  display: grid;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 44px;
+}
+
+input:user-invalid {
+  border-color: #b91c1c;
+}
+
+button[type="submit"] {
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (min-width: 48em) {
+  .form-prestamo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-prestamo > button[type="submit"] {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}

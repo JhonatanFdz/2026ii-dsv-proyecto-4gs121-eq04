@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulario de solicitud de préstamo a domicilio con validación nativa.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>Solicitar préstamo — Biblioteca Universitaria</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/formularios.css">
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="site-brand">
+      <img src="assets/img/logo-biblioteca.svg" alt="Logo Biblioteca Universitaria" width="40" height="40">
+      <div>
+        <strong>Biblioteca Universitaria</strong>
+        <p>Equipo 04 — Grupo 4GS121</p>
+      </div>
+    </div>
+    <div data-menu-contenedor>
+      <nav aria-label="Navegación de respaldo">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo y préstamos</a></li>
+          <li><a href="prestamo.html" aria-current="page">Solicitar préstamo</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    <h1>Solicitud de préstamo a domicilio</h1>
+
+    <form class="form-prestamo" action="prestamo.html" method="get">
+      <fieldset>
+        <legend>Datos del usuario</legend>
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" required maxlength="80" aria-describedby="ayuda-nombre">
+          <small id="ayuda-nombre">Escribe tu nombre y apellido.</small>
+        </div>
+        <div class="campo">
+          <label for="correo">Correo institucional</label>
+          <input id="correo" name="correo" type="email" required pattern=".+@utp\.ac\.pa$" aria-describedby="ayuda-correo">
+          <small id="ayuda-correo">Debe terminar en @utp.ac.pa.</small>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Selección del ejemplar</legend>
+        <div class="campo">
+          <label for="titulo">Título</label>
+          <input id="titulo" name="titulo" type="text" list="lista-titulos" required aria-describedby="ayuda-titulo">
+          <datalist id="lista-titulos">
+            <option value="Clean Code"></option>
+            <option value="Eloquent JavaScript"></option>
+            <option value="HTML and CSS: Design and Build Websites"></option>
+            <option value="Fundamentos de bases de datos"></option>
+            <option value="Ingeniería del software"></option>
+          </datalist>
+          <small id="ayuda-titulo">Elige un título de la Colección General.</small>
+        </div>
+
+        <div class="campo">
+          <label for="ejemplar-sala">Ejemplar e.1 (solo consulta en sala)</label>
+          <input id="ejemplar-sala" name="ejemplar_sala" type="radio" disabled aria-describedby="ayuda-ejemplar">
+          <label for="ejemplar-2">e.2</label>
+          <input id="ejemplar-2" name="ejemplar" type="radio" value="2" required>
+          <label for="ejemplar-3">e.3</label>
+          <input id="ejemplar-3" name="ejemplar" type="radio" value="3">
+          <small id="ayuda-ejemplar">El ejemplar e.1 está reservado en sala y no se puede seleccionar.</small>
+        </div>
+
+        <div class="campo">
+          <label for="fecha-retiro">Fecha de retiro</label>
+          <input id="fecha-retiro" name="fecha_retiro" type="date" min="2026-12-18" required aria-describedby="ayuda-fecha">
+          <small id="ayuda-fecha">Selecciona una fecha válida de retiro.</small>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Condiciones</legend>
+        <div class="campo">
+          <input id="condiciones" name="condiciones" type="checkbox" required aria-describedby="ayuda-condiciones">
+          <label for="condiciones">Acepto devolver el ejemplar en el plazo acordado y sin multas.</label>
+          <small id="ayuda-condiciones">Requerido para enviar la solicitud.</small>
+        </div>
+      </fieldset>
+
+      <button type="submit">Enviar solicitud</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <address>Universidad Tecnológica de Panamá — Centro Regional de Veraguas</address>
+    <time datetime="2026-12-18">18 dic 2026</time>
+  </footer>
+</body>
+</html>

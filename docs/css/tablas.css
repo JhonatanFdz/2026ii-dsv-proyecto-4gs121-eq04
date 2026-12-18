@@ -1,0 +1,65 @@
+.tabla-contenedor {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  margin-top: var(--space-3);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  padding: var(--space-3);
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+thead th {
+  background: var(--surface-alt);
+}
+
+.col-fija {
+  position: sticky;
+  left: 0;
+  background: var(--surface);
+  z-index: 1;
+}
+
+thead .col-fija {
+  background: var(--surface-alt);
+  z-index: 2;
+}
+
+tr.agotado {
+  opacity: 0.85;
+}
+
+.estado-agotado,
+.motivo-bloqueo {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.grid-creditos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--space-4);
+}
+
+.grid-creditos article {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+}
